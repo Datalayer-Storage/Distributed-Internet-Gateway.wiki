@@ -4,7 +4,7 @@ DIG is built with [ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/?
 
 ## Settings locations
 
-The `dig.server` component loads configuration settings in this order, with settings taking precedence in reverse order:
+The `dig.server` component loads configuration settings in this order, with the each set of configuration values taking precedence over those already loaded:
 
 1) `appsettings.json` in the folder with the executable. These are the default values.
 2) From environment variables. DIG specific settings will be prefixed with `dig:`.
@@ -56,7 +56,7 @@ The default Kestrel configuration binds to port 41410 and does not use TLS.
     },
 ```
 
-Have you have TLS certificates you can [configure Kestrel](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/endpoints?view=aspnetcore-8.0) to use them following this [letsencrypt](https://letsencrypt.org/) example:
+If you have TLS certificates you can [configure Kestrel](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel/endpoints?view=aspnetcore-8.0) to use them following this [letsencrypt](https://letsencrypt.org/) example:
 
 ```
     "https_port": 8787,
