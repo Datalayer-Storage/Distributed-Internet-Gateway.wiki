@@ -2,7 +2,7 @@
 
 DIG is built with [ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-8.0) and uses its [configuration providers](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-8.0). 
 
-## Settings locations
+# Settings locations
 
 The `dig.server` component loads configuration settings in this order, with the each set of configuration values taking precedence over those already loaded:
 
@@ -12,7 +12,7 @@ The `dig.server` component loads configuration settings in this order, with the 
 4) From `appsettings.user.json` in `~/.dig`. These are the user specified settings and override everything but the command line.
 5) A fully qualified path to a settings json file passed to `dig.server` on the command line. 
 
-## Logging
+# Logging
 
 [Logging can be configured](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/logging/?view=aspnetcore-8.0) in any of the above settings locations.
 
@@ -40,7 +40,7 @@ A typical logging configuration section looks like:
     },
 ```
 
-## Web Server
+# Web Server
 
 By default `dig.server` will use the built-in [ASP.NET web server, Kestrel](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel?view=aspnetcore-8.0). 
 
