@@ -14,7 +14,7 @@ The `dig.server` component loads configuration settings in this order, with the 
 
 ## Logging
 
-[Logging can be configured](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/logging/?view=aspnetcore-8.0) in any of the above settings locations. 
+[Logging can be configured](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/logging/?view=aspnetcore-8.0) in any of the above settings locations.
 
 A typical logging configuration section looks like:
 
